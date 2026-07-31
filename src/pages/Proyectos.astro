@@ -1,0 +1,160 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/styles/global.css'
+
+// Riot Studio - Project Showcase: GOBLIN SLAYER (Souls-like)
+// Inspired by FromSoftware aesthetics
+---
+
+<Layout title="Proyectos | Riot Studio - Goblin Slayer">
+    <main class="bg-black text-gray-200 min-h-screen overflow-x-hidden selection:bg-red-900 selection:text-white">
+        
+        <!-- Cinematic Hero Video/Image -->
+        <section class="relative h-screen w-full flex items-center justify-center overflow-hidden border-b border-white/10">
+            <div class="absolute inset-0 z-0">
+                <img 
+                    src="https://images.alphacoders.com/960/960533.jpg" 
+                    alt="Goblin Slayer Dark Souls Vibe" 
+                    class="w-full h-full object-cover opacity-60 scale-105"
+                />
+                <div class="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent"></div>
+                <div class="absolute inset-0 bg-gradient-to-r from-black via-transparent to-black"></div>
+            </div>
+
+            <div class="z-10 text-center px-4 max-w-5xl animate-fadeSlideUp">
+                <span class="font-special2 text-red-600 tracking-[0.5em] uppercase text-sm md:text-lg mb-4 block drop-shadow-[0_0_10px_rgba(220,38,38,0.5)]">
+                    En Desarrollo
+                </span>
+                <h1 class="font-special text-6xl md:text-9xl text-white tracking-tighter mb-6 drop-shadow-2xl">
+                    GOBLIN <span class="text-red-700">SLAYER</span>
+                </h1>
+                <p class="font-special2 text-lg md:text-xl text-gray-400 max-w-2xl mx-auto leading-relaxed italic">
+                    "No salvaré el mundo. Solo mataré goblins."
+                </p>
+                
+                <div class="mt-12 flex flex-wrap justify-center gap-6">
+                    <button class="px-8 py-3 bg-red-800/80 hover:bg-red-700 text-white font-bold tracking-widest uppercase transition-all border border-red-600/50 backdrop-blur-sm">
+                        Ver Trailer
+                    </button>
+                    <button class="px-8 py-3 bg-transparent hover:bg-white/10 text-white font-bold tracking-widest uppercase transition-all border border-white/20 backdrop-blur-sm">
+                        Galería
+                    </button>
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="absolute bottom-10 left-1/2 -translate-x-1/2 flex flex-col items-center opacity-40">
+                <span class="text-[10px] uppercase tracking-[0.3em] mb-2">Explorar</span>
+                <div class="w-[1px] h-12 bg-gradient-to-b from-white to-transparent"></div>
+            </div>
+        </section>
+
+        <!-- Game Features / Videos Section -->
+        <section class="max-w-7xl mx-auto px-6 py-32">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
+                
+                <div class="lg:col-span-5 space-y-8">
+                    <h2 class="font-special text-5xl text-white border-l-4 border-red-700 pl-6">
+                        COMBATE <br/> <span class="text-gray-500">SIN PIEDAD</span>
+                    </h2>
+                    <p class="text-gray-400 leading-relaxed font-special2 text-lg">
+                        Experimenta un sistema de combate táctico y brutal. Cada encuentro con un goblin es una lucha por la supervivencia donde el error se paga con la muerte. Inspirado en las mecánicas de precisión de los grandes títulos de FromSoftware.
+                    </p>
+                    <ul class="space-y-4 font-special2 text-sm tracking-wide text-gray-300">
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-700 rounded-full"></span>
+                            Gestión de inventario limitada y realista.
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-700 rounded-full"></span>
+                            Entornos oscuros y claustrofóbicos.
+                        </li>
+                        <li class="flex items-center gap-3">
+                            <span class="w-2 h-2 bg-red-700 rounded-full"></span>
+                            IA enemiga implacable y coordinada.
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Video Placeholder 1 -->
+                <div class="lg:col-span-7 group relative">
+                    <div class="absolute -inset-1 bg-red-900/20 rounded-lg blur opacity-25 group-hover:opacity-50 transition duration-1000"></div>
+                    <div class="relative aspect-video bg-gray-900 border border-white/10 rounded-lg overflow-hidden shadow-2xl flex items-center justify-center">
+                        <img src="https://images3.alphacoders.com/955/955437.jpg" class="absolute inset-0 w-full h-full object-cover opacity-40" alt="Combat teaser"/>
+                        <button class="z-10 w-20 h-20 bg-red-800/40 hover:bg-red-800/60 rounded-full flex items-center justify-center border border-red-500/50 backdrop-blur-sm transition-all scale-100 hover:scale-110">
+                            <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="white"><path d="m7 4 12 8-12 8V4z"/></svg>
+                        </button>
+                        <div class="absolute bottom-4 left-6">
+                            <p class="text-xs font-bold tracking-widest text-white/60 uppercase">Alpha Gameplay 0.1</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Secondary Showcase -->
+        <section class="bg-gradient-to-b from-black to-zinc-950 py-32 border-y border-white/5">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-20">
+                    <h2 class="font-special text-4xl text-white mb-4">AVANCE DE PROYECTO</h2>
+                    <div class="w-20 h-1 bg-red-700 mx-auto"></div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                    <!-- Video Placeholder 2 -->
+                    <div class="space-y-4">
+                        <div class="aspect-video bg-gray-900 border border-white/10 rounded overflow-hidden relative group">
+                             <img src="https://images6.alphacoders.com/974/974751.png" class="w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" alt="World Showcase"/>
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="px-4 py-2 bg-black/60 border border-white/20 text-[10px] tracking-[0.4em] uppercase">Atmósfera</span>
+                             </div>
+                        </div>
+                        <h3 class="text-white font-special text-xl">Diseño de Niveles</h3>
+                        <p class="text-gray-500 text-sm font-special2">Exploración de ruinas y nidos profundos donde la luz es tu mejor aliada.</p>
+                    </div>
+
+                    <!-- Video Placeholder 3 -->
+                    <div class="space-y-4">
+                        <div class="aspect-video bg-gray-900 border border-white/10 rounded overflow-hidden relative group">
+                             <img src="https://images8.alphacoders.com/956/956636.jpg" class="w-full h-full object-cover opacity-50 group-hover:scale-105 transition-transform duration-700" alt="Boss teaser"/>
+                             <div class="absolute inset-0 flex items-center justify-center">
+                                <span class="px-4 py-2 bg-black/60 border border-white/20 text-[10px] tracking-[0.4em] uppercase">Mecánicas</span>
+                             </div>
+                        </div>
+                        <h3 class="text-white font-special text-xl">Boss Encounters</h3>
+                        <p class="text-gray-500 text-sm font-special2">Enfréntate a amenazas que superan la imaginación humana.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer Call to Action -->
+        <section class="py-20 text-center border-t border-white/5">
+            <h2 class="font-special text-2xl text-gray-500 mb-8 tracking-widest uppercase">Próximamente en PC y Consolas</h2>
+            <div class="flex justify-center gap-8 opacity-30 grayscale contrast-125">
+                 <img src="https://www.fromsoftware.jp/ww/img/common/footer_logo_pc.png" class="h-6" alt="Platform"/>
+                 <img src="https://www.fromsoftware.jp/ww/img/common/footer_logo_ps5.png" class="h-6" alt="Platform"/>
+                 <img src="https://www.fromsoftware.jp/ww/img/common/footer_logo_xbox.png" class="h-6" alt="Platform"/>
+            </div>
+        </section>
+
+    </main>
+</Layout>
+
+<style>
+    .animate-fadeSlideUp {
+        animation: fadeSlideUp 1.2s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    }
+
+    @keyframes fadeSlideUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+

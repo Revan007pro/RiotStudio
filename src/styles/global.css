@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+@theme {
+    --color-primary-light: #F5F5DC;
+    --color-primary: #61E2E5;
+
+    --color-theme-blue: #383ACF;
+    --color-theme-blue-light: #66DFFF;
+    --color-theme-cyan: #61E2E5;
+    --color-theme-green: #2B8364;
+    --color-theme-green-light: #98D354;
+    --color-theme-beige: #F5F5DC;
+    --font-special: 'Amertha',sans-serif;
+    --font-special2:'Edu',sans-serif;
+}
+
+/* Custom dark mode overrides if needed */
+.dark {
+    --color-primary-light: #111827; /* gray-900 */
+}
+
+@font-face {
+    font-family: Amertha;
+    src: url('/fonts/Amertha.woff') format('woff');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+@font-face {
+    font-family: Edu;
+    src: url('/fonts/Edu.woff2');
+    font-weight: 400;
+    font-style: normal;
+    font-display: swap;
+}
+.scala{
+    @apply transform transition-transform duration-500 hover:scale-105;
+}
+
+.header{
+    @apply flex justify-center items-center text-center
+}
+
+ .animate-fadeSlideUp {
+        animation: fadeSlideUp 0.8s ease-out forwards;
+    }
+
+@keyframes fadeSlideUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}

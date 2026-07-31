@@ -1,0 +1,90 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/styles/global.css'
+import { teamMembers } from 'src/components/team.js'
+---
+<Layout title="Equipo | Riot Studio">
+    <main class="bg-primary-light dark:bg-gray-900 min-h-screen text-gray-900 dark:text-white transition-colors duration-500 overflow-hidden">
+        
+        <!-- Header Section -->
+        <header class="pt-32 pb-20 px-6 text-center relative">
+            <div class="absolute top-0 left-1/2 -translate-x-1/2 w-full h-96 bg-gradient-to-b from-theme-blue/10 to-transparent -z-10"></div>
+            <h1 class="font-special text-6xl md:text-8xl tracking-tighter animate-fadeSlideUp">
+                Mentes <span class="text-theme-blue">Creativas</span>
+            </h1>
+            <p class="font-special2 text-xl text-gray-500 mt-4 max-w-2xl mx-auto uppercase tracking-[0.2em]">
+                El motor detrás de Riot Studio
+            </p>
+        </header>
+
+        <!-- Team Grid - Modern Hover Cards -->
+        <section class="max-w-7xl mx-auto px-6 pb-32">
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 xl:grid-cols-5 gap-8">
+                {teamMembers.map((member, index) => (
+                    <div 
+                        class="group relative flex flex-col items-center animate-fadeSlideUp"
+                        style={`animation-delay: ${index * 100}ms`}
+                    >
+                        <!-- Card Container -->
+                        <div class="relative w-full aspect-[3/4] rounded-[2.5rem] overflow-hidden bg-white dark:bg-gray-800 shadow-2xl transition-all duration-500 group-hover:-translate-y-4 group-hover:shadow-theme-blue/20">
+                            
+                            <!-- Background Accent -->
+                            <div class={`absolute inset-0 bg-gradient-to-t ${member.color} to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-500`}></div>
+                            
+                            <!-- Image Placeholder/Space -->
+                            <div class="absolute inset-0 flex items-center justify-center p-6">
+                                <div class="w-full h-full rounded-3xl bg-gray-100 dark:bg-gray-700 overflow-hidden relative">
+                                    <img 
+                                        src={member.image} 
+                                        alt={member.name}
+                                        class="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700"
+                                        onerror="this.src='https://api.dicebear.com/7.x/avataaars/svg?seed=' + encodeURIComponent(this.alt)"
+                                    />
+                                    <!-- Role Badge (Mobile/Always visible) -->
+                                    <div class="absolute top-4 left-4">
+                                        <span class="px-3 py-1 bg-black/40 backdrop-blur-md text-white text-[10px] rounded-full uppercase tracking-widest border border-white/10">
+                                            {member.role}
+                                        </span>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Info Overlay -->
+                            <div class="absolute bottom-0 left-0 w-full p-8 translate-y-6 group-hover:translate-y-0 transition-transform duration-500">
+                                <h3 class="text-xl font-bold tracking-tight mb-1">{member.name}</h3>
+                                <p class="text-xs font-special2 text-gray-500 dark:text-gray-400 uppercase tracking-widest opacity-0 group-hover:opacity-100 transition-opacity delay-100">
+                                    {member.specialty}
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                ))}
+            </div>
+        </section>
+
+        <!-- Dynamic Banner -->
+        <section class="relative h-96 flex items-center justify-center overflow-hidden">
+            <div class="absolute inset-0 bg-fixed bg-cover bg-center opacity-40 grayscale" style="background-image: url('/Imagenes/3.webp')"></div>
+            <div class="absolute inset-0 bg-gradient-to-r from-theme-blue via-transparent to-theme-green opacity-30"></div>
+            <div class="relative z-10 text-center px-6">
+                <h2 class="text-4xl md:text-6xl font-bold text-white tracking-tighter drop-shadow-2xl">
+                    ¡Nuestro compromiso es la creatividad!
+                </h2>
+                <div class="w-24 h-2 bg-white mx-auto mt-8 rounded-full"></div>
+            </div>
+        </section>
+
+        <!-- Secondary Info -->
+        <section class="py-32 px-6 text-center">
+            <div class="max-w-4xl mx-auto">
+                <h2 class="text-theme-blue font-special2 text-sm uppercase tracking-[0.5em] mb-4">Filosofía</h2>
+                <p class="text-2xl md:text-4xl font-bold leading-tight">
+                    No solo escribimos código, <br/> 
+                    <span class="text-theme-green">diseñamos experiencias</span> que se quedan contigo.
+                </p>
+            </div>
+        </section>
+    </main>
+</Layout>
+
+

@@ -1,0 +1,173 @@
+---
+import "/src/styles/global.css";
+import Layout from "@/layouts/Layout.astro";
+import ThemeToggle from "@/components/ThemeToggle.jsx";
+---
+
+<Layout title="Riot Studio | Video Game Studio">
+  <main
+    class="bg-primary-light dark:bg-gray-900 min-h-screen text-gray-900 dark:text-white selection:bg-theme-cyan selection:text-white"
+  >
+    <ThemeToggle
+      class:list={"fixed right-4 bottom-1/4 z-50 floating-icon"}
+      client:load
+    />
+
+    <!-- Hero Section -->
+    <header
+      class="relative h-[60vh] flex flex-col justify-center items-center overflow-hidden"
+    >
+      <div
+        class="absolute inset-0 z-0 opacity-20 bg-[url('/Imagenes/2.webp')] bg-center [mask-image:linear-gradient(180deg,white,rgba(255,255,255,0))]"
+      >
+      </div>
+
+      <div class="z-10 text-center px-4 animate-fadeSlideUp">
+        <h1
+          class="font-special text-6xl md:text-8xl lg:text-9xl tracking-tight text-theme-blue drop-shadow-2xl"
+        >
+          RIOT STUDIO
+        </h1>
+        <p
+          class="font-special2 text-xl md:text-2xl mt-4 text-theme-green tracking-widest uppercase"
+        >
+          Estudio de Videojuegos
+        </p>
+      </div>
+    </header>
+
+    <!-- Interactive Bento Grid -->
+    <section class="max-w-7xl mx-auto px-6 py-20">
+      <div
+        class="grid grid-cols-1 md:grid-cols-4 lg:grid-cols-6 auto-rows-[200px] gap-4"
+      >
+        <!-- Main Feature: Image/Showcase -->
+        <div
+          class="md:col-span-4 md:row-span-2 relative group overflow-hidden rounded-3xl bg-amber-300 shadow-2xl"
+        >
+          <img
+            id="miImagen"
+            src="Imagenes/Diseñador.webp"
+            alt="Diseño en progreso"
+            class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+          />
+          <div
+            class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent flex flex-col justify-end p-8"
+          >
+            <span
+              class="text-white font-special2 text-sm uppercase tracking-widest"
+              >En Desarrollo</span
+            >
+            <h3 class="text-white text-3xl font-bold mt-2">Creando Mundos</h3>
+          </div>
+        </div>
+
+        <!-- Bento: Nosotros -->
+        <a
+          href="/Mision"
+          class="md:col-span-2 md:row-span-1 bg-theme-blue group rounded-3xl p-8 flex flex-col justify-between hover:brightness-110 transition-all shadow-lg overflow-hidden relative"
+        >
+          <div class="z-10">
+            <h3 class="text-white text-2xl font-bold">Nosotros</h3>
+            <p class="text-white/80 mt-2 font-special2 text-sm">
+              Nuestra pasión por el juego.
+            </p>
+          </div>
+          <div
+            class="absolute -right-4 -bottom-4 text-white/10 group-hover:rotate-12 transition-transform"
+          >
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="120"
+              height="120"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              ><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"
+              ></path><circle cx="9" cy="7" r="4"></circle><path
+                d="M23 21v-2a4 4 0 0 0-3-3.87"></path><path
+                d="M16 3.13a4 4 0 0 1 0 7.75"></path></svg
+            >
+          </div>
+        </a>
+
+        <!-- Bento: Equipo -->
+        <a
+          href="/equipo"
+          class="md:col-span-2 md:row-span-1 bg-theme-beige dark:bg-gray-800 border-2 border-theme-blue/20 group rounded-3xl p-8 flex items-center justify-center hover:scale-[1.02] transition-all shadow-lg"
+        >
+          <span
+            class="text-theme-blue dark:text-theme-cyan text-3xl font-bold tracking-tighter"
+            >EQUIPO</span
+          >
+        </a>
+
+        <!-- Bento: Proyectos (Large Vertical) -->
+        <a
+          href="/Proyectos"
+          class="md:col-span-2 md:row-span-2 bg-theme-green group rounded-3xl p-8 flex flex-col justify-end
+           relative overflow-hidden shadow-xl hover:rotate-1 transition-all
+           hover:bg-green-400"
+        >
+          <div class="absolute top-8 left-8">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="text-white/40"
+              ><path
+                d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"
+              ></path></svg
+            >
+          </div>
+          <h3 class="text-white text-4xl font-bold tracking-tighter">
+            PROYECTOS
+          </h3>
+        </a>
+
+        <!-- Bento: Por Venir -->
+        <div
+          class="md:col-span-3 md:row-span-1 bg-theme-green-light rounded-3xl p-8 flex flex-col justify-center relative overflow-hidden shadow-lg"
+        >
+          <h3 class="text-gray-900 font-bold text-xl uppercase tracking-widest">
+            A CONTINUACIÓN
+          </h3>
+          <p class="font-special2 text-2xl text-gray-800 mt-2">Goblin-Souls</p>
+          <div class="absolute top-0 right-0 p-4 opacity-20">
+            <span class="text-6xl font-bold">01</span>
+          </div>
+        </div>
+
+        <!-- Bento: Contacto -->
+        <a
+          href="/Contactenos"
+          class="md:col-span-1 md:row-span-1 bg-orange-400 group rounded-3xl p-4 flex items-center justify-center hover:bg-orange-500 transition-colors shadow-lg"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="48"
+            height="48"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="white"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="group-hover:scale-110 transition-transform"
+            ><path d="m22 2-7 20-4-9-9-4Z"></path><path d="M22 2 11 13"
+            ></path></svg
+          >
+        </a>
+      </div>
+    </section>
+  </main>
+</Layout>

@@ -1,0 +1,35 @@
+---
+import "/src/styles/global.css";
+import * as anime from "animejs";
+import { animate } from "animejs";
+const { title = "Riot Studio" } = Astro.props; //nombre en la pestaña
+---
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width" />
+    <link rel="icon" type="image/svg+xml" href="./Imagenes/1.webp" />
+    <meta name="generator" content={Astro.generator} />
+    <title>{"Riot Studio"}</title>
+    <link rel="stylesheet" href="/src/styles/global.css" />
+  </head>
+  <body
+    class="bg-primary-light dark:bg-gray-900 selection:bg-theme-cyan selection:text-white overflow-x-hidden transition-colors duration-500"
+    id="bodyPage"
+  >
+    <slot />
+
+    <script src="/script.js" is:inline></script>
+  </body>
+</html>
+
+<style>
+  html,
+  body {
+    margin: 0;
+    width: 100%;
+    height: 100%;
+  }
+</style>

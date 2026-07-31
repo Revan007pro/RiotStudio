@@ -1,0 +1,145 @@
+---
+import Layout from '@/layouts/Layout.astro'
+import '@/styles/global.css'
+
+// Riot Studio - Por Venir (Next Big Project: Bowertown)
+---
+
+<Layout title="Próximamente: Bowertown | Riot Studio">
+    <main class="bg-[#050505] text-white min-h-screen overflow-x-hidden selection:bg-theme-green-light selection:text-black">
+        
+        <!-- Hero Section -->
+        <header class="relative h-screen flex flex-col justify-center items-center">
+            <!-- Background: Dark Atmosphere -->
+            <div class="absolute inset-0 z-0">
+                <div class="absolute inset-0 bg-gradient-to-b from-transparent via-black/80 to-black z-10"></div>
+                <!-- Space for Background Image -->
+                <div class="w-full h-full bg-zinc-900 flex items-center justify-center">
+                     <svg xmlns="http://www.w3.org/2000/svg" width="100" height="100" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="0.5" stroke-linecap="round" stroke-linejoin="round" class="text-white/5"><path d="M3 21h18"/><path d="M3 7v1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7m0 1a3 3 0 0 0 6 0V7H3l2-4h14l2 4"/><path d="M5 21V10.85"/><path d="M19 21V10.85"/><path d="M9 21v-4a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v4"/></svg>
+                </div>
+            </div>
+
+            <div class="z-20 text-center px-6 animate-fadeSlideUp">
+                <span class="text-theme-green-light font-special2 text-sm tracking-[0.6em] uppercase mb-6 block">Proyecto en Desarrollo</span>
+                <h1 class="font-special text-7xl md:text-[12rem] leading-none tracking-tighter drop-shadow-[0_10px_30px_rgba(152,211,84,0.3)]">
+                    BOWER<span class="text-theme-green-light">TOWN</span>
+                </h1>
+                <p class="font-special2 text-xl md:text-3xl mt-8 text-gray-400 italic">
+                    "Donde las sombras cobran vida."
+                </p>
+                
+                <div class="mt-16">
+                    <div class="w-64 h-1 bg-white/10 mx-auto rounded-full overflow-hidden">
+                        <div class="h-full bg-theme-green-light w-1/3 animate-[loading_3s_infinite_ease-in-out]"></div>
+                    </div>
+                    <p class="text-[10px] uppercase tracking-widest text-gray-500 mt-4">Progreso de la Alpha: 35%</p>
+                </div>
+            </div>
+
+            <!-- Scroll Hint -->
+            <div class="absolute bottom-12 flex flex-col items-center gap-4 opacity-30">
+                <div class="w-5 h-8 border-2 border-white rounded-full flex justify-center p-1">
+                    <div class="w-1 h-2 bg-white rounded-full animate-bounce"></div>
+                </div>
+            </div>
+        </header>
+
+        <!-- The Premise -->
+        <section class="max-w-7xl mx-auto px-6 py-40">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center">
+                <div class="space-y-8">
+                    <h2 class="font-special text-5xl md:text-7xl leading-tight">
+                        UN PUEBLO <br/> <span class="text-theme-green">SIN MEMORIA</span>
+                    </h2>
+                    <p class="text-lg text-gray-400 font-special2 leading-relaxed">
+                        Bowertown no es un lugar que se encuentra en los mapas. Es un laberinto de recuerdos perdidos y realidades fragmentadas. En este título de aventura y misterio, deberás descubrir la verdad detrás de la Gran Neblina que consumió el pueblo hace décadas.
+                    </p>
+                    <div class="flex flex-wrap gap-4">
+                        <span class="px-4 py-2 border border-white/20 rounded-full text-xs uppercase tracking-widest bg-white/5">Misterio Psicológico</span>
+                        <span class="px-4 py-2 border border-white/20 rounded-full text-xs uppercase tracking-widest bg-white/5">Exploración No Lineal</span>
+                        <span class="px-4 py-2 border border-white/20 rounded-full text-xs uppercase tracking-widest bg-white/5">Arte Stylized Next-Gen</span>
+                    </div>
+                </div>
+
+                <!-- Concept Art Space -->
+                <div class="grid grid-cols-2 gap-4">
+                    <div class="aspect-[3/4] bg-zinc-900 rounded-3xl border border-white/10 flex items-center justify-center p-8 group overflow-hidden">
+                        <!-- Space for photo -->
+                        <div class="w-full h-full bg-gradient-to-t from-black to-zinc-800 rounded-2xl transition-transform duration-700 group-hover:scale-110"></div>
+                    </div>
+                    <div class="aspect-[3/4] bg-zinc-900 rounded-3xl border border-white/10 flex items-center justify-center p-8 mt-12 group overflow-hidden">
+                        <!-- Space for photo -->
+                        <div class="w-full h-full bg-gradient-to-t from-black to-zinc-800 rounded-2xl transition-transform duration-700 group-hover:scale-110"></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Featured Mechanics -->
+        <section class="bg-white/5 py-40 px-6 border-y border-white/10">
+            <div class="max-w-7xl mx-auto">
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-16">
+                    <div class="text-center space-y-6">
+                        <div class="w-20 h-20 bg-theme-green-light/20 rounded-full flex items-center justify-center mx-auto text-theme-green-light">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/><circle cx="12" cy="12" r="3"/></svg>
+                        </div>
+                        <h3 class="font-special text-2xl">La Visión Espectral</h3>
+                        <p class="text-sm text-gray-500 font-special2">Usa mecánicas de luz para revelar objetos y caminos que solo existen en el pasado del pueblo.</p>
+                    </div>
+
+                    <div class="text-center space-y-6">
+                        <div class="w-20 h-20 bg-theme-green-light/20 rounded-full flex items-center justify-center mx-auto text-theme-green-light">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v10"/><path d="M18.4 6.4a9 9 0 1 1-12.77.04"/></svg>
+                        </div>
+                        <h3 class="font-special text-2xl">Decisiones de Peso</h3>
+                        <p class="text-sm text-gray-500 font-special2">Cada habitante que ayudes alterará permanentemente el final y el estado físico de Bowertown.</p>
+                    </div>
+
+                    <div class="text-center space-y-6">
+                        <div class="w-20 h-20 bg-theme-green-light/20 rounded-full flex items-center justify-center mx-auto text-theme-green-light">
+                             <svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18Z"/><path d="M12 1a2 2 0 0 1 2 2c0 .7-.1 1.2-.3 1.5"/><path d="M12 23a2 2 0 0 1-2-2c0-.7.1-1.2.3-1.5"/></svg>
+                        </div>
+                        <h3 class="font-special text-2xl">Mundo Dinámico</h3>
+                        <p class="text-sm text-gray-500 font-special2">Un ciclo de día/noche que no solo cambia la iluminación, sino las leyes de la física.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Newsletter / Stay Updated -->
+        <section class="py-40 px-6 text-center">
+            <div class="max-w-2xl mx-auto space-y-12">
+                <h2 class="text-4xl md:text-6xl font-bold tracking-tighter">¿Quieres ser el primero en entrar?</h2>
+                <div class="flex flex-col md:flex-row gap-4">
+                    <input type="email" placeholder="tu@email.com" class="flex-1 bg-white/5 border border-white/10 rounded-2xl px-6 py-4 focus:outline-none focus:border-theme-green-light transition-colors"/>
+                    <button class="bg-theme-green-light text-black font-bold px-10 py-4 rounded-2xl hover:brightness-110 transition-all">SUSCRIBIRSE</button>
+                </div>
+                <p class="text-xs text-gray-600 uppercase tracking-widest">Al unirte, aceptas recibir actualizaciones sobre Bowertown y Riot Studio.</p>
+            </div>
+        </section>
+
+    </main>
+</Layout>
+
+<style>
+    @keyframes loading {
+        0%, 100% { transform: translateX(-100%); }
+        50% { transform: translateX(200%); }
+    }
+
+    .animate-fadeSlideUp {
+        animation: fadeSlideUp 1s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+        opacity: 0;
+    }
+
+    @keyframes fadeSlideUp {
+        from {
+            opacity: 0;
+            transform: translateY(40px);
+        }
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>

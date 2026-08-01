@@ -169,5 +169,120 @@ import ThemeToggle from "@/components/ThemeToggle.jsx";
         </a>
       </div>
     </section>
+
+    <!-- 3D Slider Section -->
+    <section class="max-w-7xl mx-auto px-6 py-20 overflow-hidden">
+      <div
+        class="relative h-[450px] w-full perspective-1000 flex items-center justify-center"
+      >
+        <div
+          id="slider-3d"
+          class="relative w-[300px] h-[400px] preserve-3d transition-transform duration-1000 ease-in-out"
+        >
+          <!-- Card 1 -->
+          <div
+            class="slider-card absolute inset-0 rounded-3xl bg-theme-blue overflow-hidden shadow-2xl transition-all duration-500 border border-white/10"
+          >
+            <img
+              src="/Imagenes/1.webp"
+              class="w-full h-full object-cover opacity-80"
+              alt="Proyecto 1"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end"
+            >
+              <h4 class="text-white text-2xl font-bold">Mundo Alfa</h4>
+              <p class="text-white/60 text-sm font-special2">
+                Exploración profunda
+              </p>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div
+            class="slider-card absolute inset-0 rounded-3xl bg-theme-green overflow-hidden shadow-2xl transition-all duration-500 border border-white/10"
+          >
+            <img
+              src="/Imagenes/2.webp"
+              class="w-full h-full object-cover opacity-80"
+              alt="Proyecto 2"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end"
+            >
+              <h4 class="text-white text-2xl font-bold">Goblin Souls</h4>
+              <p class="text-white/60 text-sm font-special2">Combate táctico</p>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div
+            class="slider-card absolute inset-0 rounded-3xl bg-orange-500 overflow-hidden shadow-2xl transition-all duration-500 border border-white/10"
+          >
+            <img
+              src="/Imagenes/3.webp"
+              class="w-full h-full object-cover opacity-80"
+              alt="Proyecto 3"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end"
+            >
+              <h4 class="text-white text-2xl font-bold">Riot Arena</h4>
+              <p class="text-white/60 text-sm font-special2">
+                Multijugador intenso
+              </p>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div
+            class="slider-card absolute inset-0 rounded-3xl bg-theme-cyan overflow-hidden shadow-2xl transition-all duration-500 border border-white/10"
+          >
+            <img
+              src="/Imagenes/Diseñador.webp"
+              class="w-full h-full object-cover opacity-80"
+              alt="Proyecto 4"
+            />
+            <div
+              class="absolute inset-0 bg-gradient-to-t from-black/90 via-black/20 to-transparent p-6 flex flex-col justify-end"
+            >
+              <h4 class="text-white text-2xl font-bold">Concept Art</h4>
+              <p class="text-white/60 text-sm font-special2">
+                Visiones del futuro
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <!-- 3D Navigation -->
+        <button
+          id="prev-3d"
+          class="absolute left-10 z-50 bg-white/10 hover:bg-theme-blue backdrop-blur-xl p-5 rounded-2xl text-white transition-all border border-white/20 shadow-xl group flex items-center justify-center"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="30"
+            height="30"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2.5"
+            class="group-hover:-translate-x-1 transition-transform"
+          >
+            <use href="/iconos.svg#fechaLeftIconos"></use>
+          </svg>
+        </button>
+        <button
+          id="next-3d"
+          class="absolute right-10 z-50 bg-white/10 hover:bg-theme-blue backdrop-blur-xl p-5 rounded-2xl text-white transition-all border border-white/20 shadow-xl group flex items-center justify-center"
+        >
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="30"
+            height="30"
+            fill="none"
+            class="group-hover:translate-x-1 transition-transform"
+          >
+            <use href="/iconos.svg#flechaRigthIcono"></use>
+          </svg>
+        </button>
+      </div>
+    </section>
   </main>
 </Layout>

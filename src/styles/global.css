@@ -55,3 +55,10 @@
         transform: translateY(0);
     }
 }
+
+
+ .perspective-1000 { perspective: 1200px; }
+      .preserve-3d { transform-style: preserve-3d; }
+      .slider-card {
+        backface-visibility: hidden;
+      }
